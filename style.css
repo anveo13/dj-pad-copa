@@ -8,77 +8,62 @@ body{
     background:#000;
     min-height:100vh;
     display:flex;
-    flex-direction: column;
-    justify-content:center;
+    flex-direction:column;
     align-items:center;
     padding:20px;
-    font-family:Arial, sans-serif;
+    font-family:Arial,sans-serif;
+}
+
+.tabs{
+    width:100%;
+    max-width:600px;
+    display:flex;
+    gap:4%;
+    margin-bottom:30px;
+}
+
+.tab{
+    flex:0 0 48%;
+    padding:16px;
+    border:none;
+    border-radius:12px;
+    font-size:1.1rem;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.page{
+    width:100%;
+    display:none;
+}
+
+.page.active{
+    display:block;
 }
 
 .container{
     width:100%;
-    max-width:500px;
-
+    max-width:600px;
+    margin:0 auto;
     display:grid;
-    grid-template-columns:repeat(4, 1fr);
-    gap:15px;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
 }
 
 .pad{
     aspect-ratio:1/1;
-
     border:none;
-    border-radius:15px;
-
-    font-size:1.5rem;
+    border-radius:18px;
+    font-size:1.8rem;
     font-weight:bold;
-
     cursor:pointer;
-
-    background:linear-gradient(
-        135deg,
-        #009739,
-        #FFDF00
-    );
-
     color:#000;
-
-    box-shadow:
-        0 4px 10px rgba(0,0,0,.4);
-
+    box-shadow:0 4px 10px rgba(0,0,0,.4);
     transition:.1s;
 }
 
-.pad:active{
-    transform:scale(.95);
-    filter:brightness(1.2);
-}
-
-.tabs{
-    display:flex;
-    align-items:center;
-    gap:12px;
-    margin:20px auto 30px;
-}
-
-.tab{
-    flex:1;
-    padding:12px;
-    border:none;
-    border-radius:12px;
-    font-weight:bold;
-    cursor:pointer;
-}
-
-.page{ display:none; }
-.page.active{ display:block; }
-
 body.theme-futebol .pad{
     background:linear-gradient(135deg,#009c3b,#ffdf00);
-}
-
-body.theme-arraia{
-    background:#000; 
 }
 
 body.theme-arraia .pad{
@@ -88,4 +73,9 @@ body.theme-arraia .pad{
 body.theme-arraia .tab.active{
     background:#e63946;
     color:#fff;
+}
+
+.pad:active{
+    transform:scale(.95);
+    filter:brightness(1.2);
 }

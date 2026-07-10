@@ -39,3 +39,11 @@ pads.forEach(pad => {
     });
 
 });
+
+document.getElementById('stopBtn').addEventListener('click', () => {
+    if (currentAudio) {
+        currentAudio.pause();
+        currentAudio.currentTime = 0;
+        currentAudio = null;
+    }
+});
