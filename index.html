@@ -4,31 +4,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mesa DJ Brasil</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="theme-futebol">
 
-    <div class="container">
+    <div class="tabs">
+        <button class="tab active" data-target="futebol">⚽ Futebol</button>
+        <button class="tab" data-target="arraia">🎉 Arraiá</button>
+    </div>
 
-        <button class="pad" data-sound="audios/rayan.mp3">1</button>
-        <button class="pad" data-sound="audios/paquetop.mp3">2</button>
-        <button class="pad" data-sound="audios/som3.mp3">3</button>
-        <button class="pad" data-sound="audios/som4.mp3">4</button>
+    <div id="futebol" class="page active">
+        <div class="container">
+            <button class="pad" data-sound="audios/rayan.mp3">1</button>
+            <button class="pad" data-sound="audios/paquetop.mp3">2</button>
+            <button class="pad" data-sound="audios/som3.mp3">3</button>
+            <button class="pad" data-sound="audios/som4.mp3">4</button>
+            <button class="pad" data-sound="audios/som5.mp3">5</button>
+            <button class="pad" data-sound="audios/som6.mp3">6</button>
+            <button class="pad" data-sound="audios/som7.mp3">7</button>
+            <button class="pad" data-sound="audios/som8.mp3">8</button>
+            <button class="pad" data-sound="audios/som9.mp3">9</button>
+            <button class="pad" data-sound="audios/som10.mp3">10</button>
+            <button class="pad" data-sound="audios/som11.mp3">11</button>
+            <button class="pad" data-sound="audios/som12.mp3">12</button>
+        </div>
+    </div>
 
-        <button class="pad" data-sound="audios/som5.mp3">5</button>
-        <button class="pad" data-sound="audios/som6.mp3">6</button>
-        <button class="pad" data-sound="audios/som7.mp3">7</button>
-        <button class="pad" data-sound="audios/som8.mp3">8</button>
-
-        <button class="pad" data-sound="audios/som9.mp3">9</button>
-        <button class="pad" data-sound="audios/som10.mp3">10</button>
-        <button class="pad" data-sound="audios/som11.mp3">11</button>
-        <button class="pad" data-sound="audios/som12.mp3">12</button>
-
+    <div id="arraia" class="page">
+        <div class="container">
+            <button class="pad" data-sound="arraia/som1.mp3">1</button>
+            <button class="pad" data-sound="arraia/som2.mp3">2</button>
+            <button class="pad" data-sound="arraia/som3.mp3">3</button>
+            <button class="pad" data-sound="arraia/som4.mp3">4</button>
+            <button class="pad" data-sound="arraia/som5.mp3">5</button>
+            <button class="pad" data-sound="arraia/som6.mp3">6</button>
+            <button class="pad" data-sound="arraia/som7.mp3">7</button>
+            <button class="pad" data-sound="arraia/som8.mp3">8</button>
+            <button class="pad" data-sound="arraia/som9.mp3">9</button>
+            <button class="pad" data-sound="arraia/som10.mp3">10</button>
+            <button class="pad" data-sound="arraia/som11.mp3">11</button>
+            <button class="pad" data-sound="arraia/som12.mp3">12</button>
+        </div>
     </div>
 
     <script src="script.js"></script>
-
 </body>
 </html>

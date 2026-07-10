@@ -5,9 +5,10 @@
 }
 
 body{
-    background:#111;
+    background:#000;
     min-height:100vh;
     display:flex;
+    flex-direction: column;
     justify-content:center;
     align-items:center;
     padding:20px;
@@ -51,4 +52,40 @@ body{
 .pad:active{
     transform:scale(.95);
     filter:brightness(1.2);
+}
+
+.tabs{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin:20px auto 30px;
+}
+
+.tab{
+    flex:1;
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.page{ display:none; }
+.page.active{ display:block; }
+
+body.theme-futebol .pad{
+    background:linear-gradient(135deg,#009c3b,#ffdf00);
+}
+
+body.theme-arraia{
+    background:#000; 
+}
+
+body.theme-arraia .pad{
+    background:linear-gradient(135deg,#ff6b35,#ffd23f);
+}
+
+body.theme-arraia .tab.active{
+    background:#e63946;
+    color:#fff;
 }
