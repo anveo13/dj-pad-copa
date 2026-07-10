@@ -54,7 +54,7 @@ body{
     aspect-ratio:1/1;
     border:none;
     border-radius:18px;
-    font-size:1.8rem;
+    font-size:1.1rem;
     font-weight:bold;
     cursor:pointer;
     color:#000;
@@ -79,3 +79,4 @@ body.theme-arraia .tab.active{
     transform:scale(.95);
     filter:brightness(1.2);
 }
+
